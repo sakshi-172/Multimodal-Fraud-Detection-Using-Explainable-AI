@@ -1,4 +1,4 @@
-# 💳 Multimodal Fraud Detection using Explainable AI
+# 💳 Fraud Detection & Risk Analytics Using Explainable AI
 
 A high-performance fraud detection system that combines **tabular, sequential, and graph-based learning** using XGBoost, BiLSTM, and GraphSAGE, with a late-fusion stacking model and SHAP-based explainability.
 
